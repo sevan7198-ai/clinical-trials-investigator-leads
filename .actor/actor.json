@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "clinical-trials-investigator-leads",
+  "title": "ClinicalTrials.gov Investigator Contacts, Sponsors & Pharma Pipeline Leads",
+  "description": "Extract recruiting clinical trials from the official ClinicalTrials.gov v2 API with flattened Principal Investigator & Central Contact names, direct emails, phone numbers, pharma sponsors, phases, drug/device interventions, and hospital sites.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json"
+}

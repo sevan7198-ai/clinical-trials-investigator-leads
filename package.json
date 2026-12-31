@@ -1,0 +1,14 @@
+{
+  "name": "clinical-trials-investigator-leads",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify Pay-Per-Event Actor: Official ClinicalTrials.gov v2 Recruiting Studies, Sponsors, Drug/Device Interventions & Verified Investigator Contact (Name, Email, Phone) Extractor",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  }
+}

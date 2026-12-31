@@ -1,0 +1,62 @@
+{
+  "title": "ClinicalTrials.gov Investigator & Sponsor Leads Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "condition": {
+      "title": "Disease / Medical Condition",
+      "type": "string",
+      "description": "Optional condition query (e.g., \"oncology\", \"diabetes\", \"alzheimer\", \"obesity\"). Leave blank for all conditions.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "intervention": {
+      "title": "Drug / Therapy / Device Intervention",
+      "type": "string",
+      "description": "Optional drug, biologic, or device filter (e.g., \"GLP-1\", \"CAR-T\", \"pembrolizumab\").",
+      "editor": "textfield",
+      "default": ""
+    },
+    "sponsor": {
+      "title": "Sponsor / Pharma Company",
+      "type": "string",
+      "description": "Optional lead sponsor keyword (e.g., \"Pfizer\", \"Eli Lilly\", \"Novartis\").",
+      "editor": "textfield",
+      "default": ""
+    },
+    "location": {
+      "title": "Country / State / City Filter",
+      "type": "string",
+      "description": "Optional geographic filter (e.g., \"United States\", \"California\", \"Boston\").",
+      "editor": "textfield",
+      "default": "United States"
+    },
+    "statuses": {
+      "title": "Recruitment Statuses",
+      "type": "array",
+      "description": "ClinicalTrials.gov overall status filters (RECRUITING, NOT_YET_RECRUITING, ACTIVE_NOT_RECRUITING, ENROLLING_BY_INVITATION).",
+      "editor": "stringList",
+      "default": ["RECRUITING", "NOT_YET_RECRUITING"],
+      "prefill": ["RECRUITING", "NOT_YET_RECRUITING"]
+    },
+    "onlyIndustrySponsors": {
+      "title": "Only Industry / Commercial Pharma Sponsors",
+      "type": "boolean",
+      "description": "Filter strictly to commercial INDUSTRY sponsors (excludes academic/NIH-only studies) — ideal for B2B CRO & pharma vendor sales.",
+      "default": false
+    },
+    "onlyWithContactEmail": {
+      "title": "Only Studies With Verified Direct Contact Email",
+      "type": "boolean",
+      "description": "Guarantees every returned row includes at least one direct central/site contact email address.",
+      "default": true
+    },
+    "maxResults": {
+      "title": "Max Trial Records",
+      "type": "integer",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  }
+}
